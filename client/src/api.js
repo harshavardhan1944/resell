@@ -1,5 +1,7 @@
 // api.js — thin client for the Pehna API
-const BASE = "/api";
+// In production, set VITE_API_URL to your Railway/Render backend URL
+// e.g. https://pehna-api.up.railway.app
+const BASE = (import.meta.env.VITE_API_URL || "") + "/api";
 
 export function getToken() { return sessionToken; }
 let sessionToken = null;
